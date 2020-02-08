@@ -5,3 +5,8 @@ This project controls 4 led matrices in series. Ever matrix is controlled by the
 * [ledControl Library](https://github.com/wayoda/LedControl)
 
 
+[[/images/ledmatrix4/result.jpg]]
+
+
+[[/images/ledmatrix4/hookup.jpg]]
+
