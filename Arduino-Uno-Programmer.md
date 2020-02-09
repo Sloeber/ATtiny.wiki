@@ -10,7 +10,8 @@ First, we need to add ATtiny support to Sloeber. In Sloeber, open the Arduino me
 
 You will see a big text box. Add the following line to the end of the list.
 
-     https://raw.githubusercontent.com/damellis/attiny/ide-1.6.x-boards-manager/package_damellis_attiny_index.json
+> https://raw.githubusercontent.com/damellis/attiny/ide-1.6.x-boards-manager/package_damellis_attiny_index.json
+
 
 [[/images/programmer/third_party.png]]
 
@@ -24,7 +25,7 @@ Look for the ATtiny board and select it.
 [[/images/programmer/select_tiny.png]]
 
 ## Programming the UNO to be a programmer
-Select the project _cc_arduino_isp_ and select properties from the context menu. In the preferences that appear, update the correct com port and press _Apply and Close_.
+Import the _cc_arduino_isp_ project from the Sloeber/ATtiny repository and select properties from the context menu. In the preferences that appear, update the correct com port and press _Apply and Close_.
 
 [[/images/programmer/unocomport.png]]
 
