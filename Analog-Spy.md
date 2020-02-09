@@ -1,7 +1,11 @@
 # Communicate the value of the analog port through binary LED flashing
 There are some ways to do serial communication with the ATtiny but all of them involve a shitload of work. 
 
-A more lightweight way of communication a value can be achieved with this sketch. It flashes a value between 0 and 1023 to you through attached LEDs. Port 0 communicates the high bits and port 1 communicates the low bits. All you need to do is to scribble along to get the value on the analog port.
+A more lightweight way of communication a value can be achieved with this sketch. It flashes a value between 0 and 1023 to you through attached LEDs. Port 0 communicates the high bits and port 1 communicates the low bits. 
+
+After the setup of the sketch is complete, the value of the analog port is communicated over and over. 
+
+You write down a '1' for a green light flash and a '0' for a red LED flash. This will result in a 10-bit binary number. If you do not speak binary (e.g. you do not know that 1 + 1 = 10) then search the web for **_binary to decimal conversion_** and enter the 10 bits binary number to get the decimal value.
 
 ## Sketch
 
