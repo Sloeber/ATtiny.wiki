@@ -24,4 +24,4 @@ The start sequence flashes both LEDs three times. This is an indication that the
 * Green LED between DP0 and GND through a current limiting resistor.
 * Red LED between DP1 and GND through a current limiting resistor.
 
-![](/images/analogSpy/analogspy_pinout.jpg)
+[[/images/analogSpy/analogspy_pinout.jpg]]
