@@ -14,7 +14,7 @@ You will see a big text box. Add the following line to the end of the list.
 
 [[/images/programmer/third_party.png]]
 
-Press Apply and Close.
+Press _Apply and Close_.
 
 ## Activating ATtiny Support
 In Sloeber, open the Arduino menu and select preferences again. Inside the window that appears, select the _**Platforms and Boards**_ node.
