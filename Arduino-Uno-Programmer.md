@@ -70,13 +70,13 @@ Fill in the blanks to program the ATtiny:
 
 [[/images/programmer/new_sketch_4.png]]
 
-Open Blink.ino and change the port. In this case, it is port 0 which is pin number 5 [See the ATtiny pinouts here](https://arduino.pinout.guide/attiny_generic_pinout_and_ISP_pins.png)
+Open Blink.ino and change the port. In this case, it is DP1 which is pin number 6 [See the ATtiny pinouts here](https://arduino.pinout.guide/attiny_generic_pinout_and_ISP_pins.png)
 
 [[/images/programmer/new_sketch_5.png]]
 
 
 ## Test
-Hookup the ATtiny to the Uno and upload the sketch. After success, hook it up and test the blink. The hookup is similar to the [[Blink]] sketch but this example uses a different port.
+Hookup the ATtiny to the Uno and upload the sketch. After success, hook it up and test the blink. The hookup is the same as described in the [[Blink]] sketch.
  
 
  
