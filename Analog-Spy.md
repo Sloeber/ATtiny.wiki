@@ -7,6 +7,8 @@ After the setup of the sketch is complete, the value of the analog port is commu
 
 You write down a '1' for a DP0 LED flash and a '0' for a DP1 LED flash. This will result in a 10-bit binary number. If you do not speak binary (e.g. you do not know that 1 + 1 = 10) then search the web for **_binary to decimal conversion_** and enter the 10 bits binary number to get the decimal value.
 
+* [Project](https://github.com/Sloeber/ATtiny/tree/master/io_sloeber_analogspy)
+
 ## Sketch
 
 ### Start Sequence
