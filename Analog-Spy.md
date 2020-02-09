@@ -5,7 +5,7 @@ A more lightweight way of communication a value can be achieved with this sketch
 
 After the setup of the sketch is complete, the value of the analog port is communicated over and over. 
 
-You write down a '1' for a green light flash and a '0' for a red LED flash. This will result in a 10-bit binary number. If you do not speak binary (e.g. you do not know that 1 + 1 = 10) then search the web for **_binary to decimal conversion_** and enter the 10 bits binary number to get the decimal value.
+You write down a '1' for a DP0 LED flash and a '0' for a DP1 LED flash. This will result in a 10-bit binary number. If you do not speak binary (e.g. you do not know that 1 + 1 = 10) then search the web for **_binary to decimal conversion_** and enter the 10 bits binary number to get the decimal value.
 
 ## Sketch
 
